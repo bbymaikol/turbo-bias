@@ -75,6 +75,8 @@ fecha,sesion,mercado,dir
 2026-12-07,ny,ORO,-1
 2026-12-08,londres,NQ,0
 2026-12-08,londres,ORO,1
+2026-12-08,ny,NQ,0
+2026-12-08,ny,ORO,-1
 2026-10-13,dia,WNQ,1
 2026-10-14,dia,WNQ,1
 2026-10-15,dia,WNQ,0
